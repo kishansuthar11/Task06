@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="hero">
+  <h1>Hello, I'm <span class="highlight">Kishan Suthar</span></h1>
+  <p>Aspiring <b>Python Backend Developer</b> | MCA (AI & DS)</p>
+  <a href="{{ url_for('resume') }}" class="btn">View Resume</a>
+  <a href="{{ url_for('static', filename='Kishan_Suthar__MCA__2025.pdf') }}" class="btn" download>Download Resume</a>
+</div>
+
+<hr>
+
+<h2>Skills</h2>
+<ul class="skills">
+  <li>Python, C++, Java</li>
+  <li>Flask, Django, FastAPI</li>
+  <li>MySQL, Git, Pandas</li>
+  <li>HTML, CSS, JavaScript</li>
+</ul>
+
+<h2>Projects</h2>
+<div class="card">
+  <h3>Supermarket Management System</h3>
+  <p>Designed for managing inventory, sales, and customer records.</p>
+</div>
+<div class="card">
+  <h3>Learning Module (Python)</h3>
+  <p>Implemented OOP concepts and Python basics for self-learning.</p>
+</div>
+<div class="card">
+  <h3>Portfolio Website</h3>
+  <p>Responsive personal portfolio site using Flask.</p>
+</div>
+
+<h2>Experience</h2>
+<ul>
+  <li><b>Softraw IT Solutions</b> – Python Backend Developer Intern (4 months)</li>
+  <li><b>VIQAYSYS-INNOVATION</b> – Python Intern (2 months)</li>
+  <li><b>Encryptix</b> – Web Development Intern (4 weeks)</li>
+</ul>
+{% endblock %}
